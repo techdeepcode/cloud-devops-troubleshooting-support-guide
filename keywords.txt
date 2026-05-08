@@ -1,0 +1,37 @@
+﻿PRIMARY KEYWORD
+cloud DevOps troubleshooting support
+
+SECONDARY KEYWORDS
+cloud troubleshooting help
+DevOps issue support
+AWS troubleshooting
+Kubernetes fix help
+infrastructure debugging
+
+LONG-TAIL KEYWORDS
+real-time cloud DevOps troubleshooting support
+AWS infrastructure debugging help
+Kubernetes pod fix support
+Terraform state issue help
+CI/CD pipeline debugging support
+
+COUNTRY KEYWORDS
+cloud troubleshooting USA
+DevOps help Canada
+AWS fix UK
+Kubernetes support Europe
+cloud debugging Australia
+
+TECHNOLOGY KEYWORDS
+Kubernetes debugging help
+Terraform state fix
+GitHub Actions debugging
+AWS VPC troubleshooting
+Docker container fix
+
+LEAD-INTENT KEYWORDS
+urgent cloud issue help
+Kubernetes down fix
+AWS production problem
+same day DevOps troubleshooting
+infrastructure crisis support
